@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the complete VELORA Eastern Wear and Fine Jewellery collection.">
+    <title>Shop All | VELORA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="shop-page">
+
+    <div class="announcement-bar">
+        Complimentary delivery on orders above Rs. 15,000
+    </div>
+
+    <header class="header">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation">
+            <span></span>
+            <span></span>
+        </button>
+
+        <a href="index.html" class="logo">VELORA<span>.</span></a>
+
+        <nav class="navbar" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="clothing.html">Clothing</a>
+            <a href="jewellery.html">Jewellery</a>
+            <a href="shop.html" class="active">Shop All</a>
+            <a href="lookbook.html">Lookbook</a>
+            <a href="about.html">Our Story</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="search.html">Search</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="cart.html">Bag (<span id="cartCount">0</span>)</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="shop-hero">
+            <p class="eyebrow">THE COMPLETE COLLECTION</p>
+            <h1>Discover <em>VELORA.</em></h1>
+            <p>
+                Explore timeless Eastern Wear and thoughtfully curated
+                Fine Jewellery, selected for every occasion.
+            </p>
+        </section>
+
+        <section class="shop-section section-padding">
+
+            <div class="shop-toolbar">
+
+                <div class="shop-results">
+                    <h2>All Products</h2>
+                    <p id="shopResultCount">Explore our collection</p>
+                </div>
+
+                <div class="shop-controls">
+
+                    <div class="shop-filters">
+                        <button class="filter-btn active" data-filter="All">
+                            All
+                        </button>
+
+                        <button class="filter-btn" data-filter="Eastern Wear">
+                            Eastern Wear
+                        </button>
+
+                        <button class="filter-btn" data-filter="Jewellery">
+                            Jewellery
+                        </button>
+                    </div>
+
+                    <div class="sort-control">
+                        <label for="sortProducts">Sort by</label>
+
+                        <select id="sortProducts">
+                            <option value="featured">Featured</option>
+                            <option value="low-high">Price: Low to High</option>
+                            <option value="high-low">Price: High to Low</option>
+                            <option value="name">Name: A to Z</option>
+                        </select>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="product-grid" id="shopGrid">
+                <!-- All 24 products will be rendered through JavaScript -->
+            </div>
+
+            <p id="shopEmptyMessage" class="shop-empty-message" hidden>
+                No products found in this collection.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="footer-brand">
+            <a href="index.html" class="logo">VELORA<span>.</span></a>
+            <p>Timeless fashion. Thoughtful details. Lasting elegance.</p>
+        </div>
+
+        <div class="footer-column">
+            <h3>Explore</h3>
+            <a href="shop.html">Shop All</a>
+            <a href="clothing.html">Clothing</a>
+            <a href="jewellery.html">Jewellery</a>
+            <a href="lookbook.html">Lookbook</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Information</h3>
+            <a href="about.html">Our Story</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQs</a>
+            <a href="shipping-returns.html">Shipping & Returns</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Customer Care</h3>
+            <a href="size-guide.html">Size Guide</a>
+            <a href="cart.html">Shopping Bag</a>
+            <a href="wishlist.html">Wishlist</a>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 VELORA. All rights reserved.</p>
+            <p>Designed with timeless elegance.</p>
+        </div>
+
+    </footer>
+<!-- GSAP Animation Library -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+
+<!-- Main JavaScript -->
+<script src="script.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

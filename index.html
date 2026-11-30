@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VELORA — Discover timeless Eastern fashion and fine jewellery.">
+    <title>VELORA | Timeless Fashion & Jewellery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link
+    href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+    rel="stylesheet">
+</head>
+<body>
+
+    <div class="announcement-bar">
+        Complimentary delivery on orders above Rs. 15,000
+    </div>
+
+    <header class="header">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation">
+            <span></span>
+            <span></span>
+        </button>
+
+        <a href="index.html" class="logo">VELORA<span>.</span></a>
+
+        <nav class="navbar" id="mainNavbar">
+            <a href="index.html" class="active">Home</a>
+            <a href="clothing.html">Clothing</a>
+            <a href="jewellery.html">Jewellery</a>
+            <a href="shop.html">Shop All</a>
+            <a href="lookbook.html">Lookbook</a>
+            <a href="about.html">Our Story</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="search.html">Search</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="cart.html">Bag (<span id="cartCount">0</span>)</a>
+        </div>
+    </header>
+
+    <main>
+     <section class="hero">
+
+    <div class="hero-content">
+        <p class="eyebrow">THE ART OF TIMELESS STYLE</p>
+
+        <h1>Elegance in every <em>detail.</em></h1>
+
+        <p class="hero-description">
+            Discover thoughtfully curated Eastern wear and fine jewellery,
+            designed to make every moment unforgettable.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="shop.html" class="btn btn-primary">Explore Collection</a>
+            <a href="lookbook.html" class="btn btn-outline">View Lookbook</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img
+            src="https://images.pexels.com/photos/31874456/pexels-photo-31874456.jpeg"
+            alt="Elegant Pakistani embroidered shalwar kameez with traditional jewellery"
+        >
+    </div>
+
+</section>
+
+      <section class="categories section-padding" data-aos="fade-up">
+
+    <div class="section-heading">
+        <p class="eyebrow">EXPLORE VELORA</p>
+        <h2>Curated for <em>you.</em></h2>
+        <p>Discover pieces that celebrate individuality and timeless beauty.</p>
+    </div>
+
+    <div class="category-grid">
+
+        <!-- CLOTHING CARD -->
+        <a href="clothing.html" class="category-card">
+
+            <img
+                src="https://www.umnaa.co.uk/cdn/shop/files/1_20250306_210346_0000.png?v=1741277839"
+                alt="Eastern Wear Collection"
+                loading="lazy"
+            >
+
+            <div class="category-overlay">
+                <span>01 / FASHION</span>
+                <h3>Eastern Wear</h3>
+                <span class="category-link">Discover Collection</span>
+            </div>
+
+        </a>
+
+        <!-- JEWELLERY CARD -->
+        <a href="jewellery.html" class="category-card">
+
+            <img
+                src="https://punjabjewellers.ca/cdn/shop/files/banner-first.png?v=1775716276&width=1200"
+                alt="Fine Gold Jewellery Collection"
+                loading="lazy"
+            >
+
+            <div class="category-overlay">
+                <span>02 / ACCESSORIES</span>
+                <h3>Fine Jewellery</h3>
+                <span class="category-link">Discover Collection</span>
+            </div>
+
+        </a>
+
+    </div>
+
+</section>
+
+        <section class="featured section-padding">
+            <div class="section-heading">
+                <p class="eyebrow">THE VELORA EDIT</p>
+                <h2>Selected <em>pieces.</em></h2>
+                <p>A selection of timeless designs from our collections.</p>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+                <!-- Products will be rendered through JavaScript -->
+            </div>
+
+            <div class="center-action">
+                <a href="shop.html" class="btn btn-outline">View All Products</a>
+            </div>
+        </section>
+
+        <section class="editorial">
+            <div class="editorial-image">
+                <img src="https://images.pexels.com/photos/247204/pexels-photo-247204.jpeg" alt="Fashion editorial">
+            </div>
+
+            <div class="editorial-content">
+                <p class="eyebrow">BEYOND TRENDS</p>
+                <h2>Style that tells <em>your story.</em></h2>
+                <p>
+                    At VELORA, we believe true elegance is never defined by
+                    trends. It lives in the details, the craftsmanship and
+                    the confidence of wearing something that feels uniquely yours.
+                </p>
+                <a href="about.html" class="text-link">Discover Our Story</a>
+            </div>
+        </section>
+
+        <section class="newsletter section-padding">
+            <p class="eyebrow">STAY CONNECTED</p>
+            <h2>A little more <em>VELORA.</em></h2>
+            <p>Be the first to discover new collections and latest arrivals.</p>
+
+            <form id="newsletterForm" class="newsletter-form">
+                <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+            <p id="newsletterMessage" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-brand">
+            <a href="index.html" class="logo">VELORA<span>.</span></a>
+            <p>Timeless fashion. Thoughtful details. Lasting elegance.</p>
+        </div>
+
+        <div class="footer-column">
+            <h3>Explore</h3>
+            <a href="shop.html">Shop All</a>
+            <a href="clothing.html">Clothing</a>
+            <a href="jewellery.html">Jewellery</a>
+            <a href="lookbook.html">Lookbook</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Information</h3>
+            <a href="about.html">Our Story</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQs</a>
+            <a href="shipping-returns.html">Shipping & Returns</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Customer Care</h3>
+            <a href="size-guide.html">Size Guide</a>
+            <a href="cart.html">Shopping Bag</a>
+            <a href="wishlist.html">Wishlist</a>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 VELORA. All rights reserved.</p>
+            <p>Designed with timeless elegance.</p>
+        </div>
+    </footer>
+<!-- GSAP Library -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+
+<!-- GSAP ScrollTrigger -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+
+<!-- AOS CSS Animation Library -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<!-- Initialize AOS -->
+<script>
+    AOS.init({
+        duration: 900,
+        once: true,
+        offset: 100,
+        easing: "ease-out-cubic"
+    });
+</script>
+
+<!-- Main JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
+

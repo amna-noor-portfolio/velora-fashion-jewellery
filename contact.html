@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with VELORA for product and order inquiries.">
+    <title>Contact Us | VELORA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="contact-page">
+
+    <div class="announcement-bar">
+        Complimentary delivery on orders above Rs. 15,000
+    </div>
+
+    <header class="header">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation">
+            <span></span>
+            <span></span>
+        </button>
+
+        <a href="index.html" class="logo">VELORA<span>.</span></a>
+
+        <nav class="navbar" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="clothing.html">Clothing</a>
+            <a href="jewellery.html">Jewellery</a>
+            <a href="shop.html">Shop All</a>
+            <a href="lookbook.html">Lookbook</a>
+            <a href="about.html">Our Story</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="search.html">Search</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="cart.html">Bag (<span id="cartCount">0</span>)</a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- CONTACT HERO -->
+
+        <section class="contact-hero">
+            <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+            <h1>Let's start a <em>conversation.</em></h1>
+            <p>
+                Have a question about our collections or need assistance
+                with an order? Send us an inquiry.
+            </p>
+        </section>
+
+        <!-- CONTACT CONTENT -->
+
+        <section class="contact-section">
+
+            <div class="contact-information">
+
+                <p class="eyebrow">GET IN TOUCH</p>
+
+                <h2>We're here to <em>help.</em></h2>
+
+                <p class="contact-intro">
+                    Whether you are exploring our collections or
+                    have a question about a product, we welcome
+                    your inquiries.
+                </p>
+
+                <div class="contact-detail">
+                    <span>01 / CUSTOMER SUPPORT</span>
+                    <h3>General Inquiries</h3>
+                    <p>Questions about products, collections and orders.</p>
+                </div>
+
+                <div class="contact-detail">
+                    <span>02 / ORDER ASSISTANCE</span>
+                    <h3>Shopping Assistance</h3>
+                    <p>Information about shopping, delivery and returns.</p>
+                </div>
+
+                <div class="contact-detail">
+                    <span>03 / BRAND INFORMATION</span>
+                    <h3>Connect with VELORA</h3>
+                    <p>Share your feedback and suggestions with our team.</p>
+                </div>
+
+                <div class="contact-note">
+                    We appreciate your interest in VELORA and look
+                    forward to hearing from you.
+                </div>
+
+            </div>
+
+            <!-- CONTACT FORM -->
+
+            <div class="contact-form-wrapper">
+
+                <div class="contact-form-heading">
+                    <p class="eyebrow">SEND AN INQUIRY</p>
+                    <h2>Write to <em>us.</em></h2>
+                    <p>Complete the form below to submit your message.</p>
+                </div>
+
+                <form id="contactForm" class="contact-form">
+
+                    <div class="contact-field">
+                        <label for="contactName">Full Name</label>
+                        <input
+                            type="text"
+                            id="contactName"
+                            name="contactName"
+                            placeholder="Enter your name"
+                            required
+                        >
+                    </div>
+
+                    <div class="contact-field">
+                        <label for="contactEmail">Email Address</label>
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            name="contactEmail"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="contact-field">
+                        <label for="contactSubject">Subject</label>
+                        <select
+                            id="contactSubject"
+                            name="contactSubject"
+                            required
+                        >
+                            <option value="" disabled selected>
+                                Select an inquiry type
+                            </option>
+                            <option value="Product Inquiry">Product Inquiry</option>
+                            <option value="Order Assistance">Order Assistance</option>
+                            <option value="Delivery Information">Delivery Information</option>
+                            <option value="Returns and Exchange">Returns and Exchange</option>
+                            <option value="General Feedback">General Feedback</option>
+                        </select>
+                    </div>
+
+                    <div class="contact-field">
+                        <label for="contactMessage">Your Message</label>
+                        <textarea
+                            id="contactMessage"
+                            name="contactMessage"
+                            rows="6"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary contact-submit">
+                        Submit Inquiry
+                    </button>
+
+                    <p
+                        id="contactFormMessage"
+                        class="contact-form-message"
+                        aria-live="polite"
+                    ></p>
+
+                </form>
+
+                <p class="contact-demo-note">
+                    This is a front-end demonstration form.
+                    Messages are not sent or stored.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT CTA -->
+
+        <section class="contact-cta">
+            <p class="eyebrow">EXPLORE THE VELORA EXPERIENCE</p>
+            <h2>Find something <em>timeless.</em></h2>
+            <a href="shop.html" class="btn btn-primary">
+                Explore Collection
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="footer-brand">
+            <a href="index.html" class="logo">VELORA<span>.</span></a>
+            <p>Timeless fashion. Thoughtful details. Lasting elegance.</p>
+        </div>
+
+        <div class="footer-column">
+            <h3>Explore</h3>
+            <a href="shop.html">Shop All</a>
+            <a href="clothing.html">Clothing</a>
+            <a href="jewellery.html">Jewellery</a>
+            <a href="lookbook.html">Lookbook</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Information</h3>
+            <a href="about.html">Our Story</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQs</a>
+            <a href="shipping-returns.html">Shipping & Returns</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Customer Care</h3>
+            <a href="size-guide.html">Size Guide</a>
+            <a href="cart.html">Shopping Bag</a>
+            <a href="wishlist.html">Wishlist</a>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 VELORA. All rights reserved.</p>
+            <p>Designed with timeless elegance.</p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

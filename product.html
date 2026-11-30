@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover product details at VELORA.">
+    <title>Product Details | VELORA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="product-page">
+
+    <div class="announcement-bar">
+        Complimentary delivery on orders above Rs. 15,000
+    </div>
+
+    <header class="header">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation">
+            <span></span>
+            <span></span>
+        </button>
+
+        <a href="index.html" class="logo">VELORA<span>.</span></a>
+
+        <nav class="navbar" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="clothing.html">Clothing</a>
+            <a href="jewellery.html">Jewellery</a>
+            <a href="shop.html">Shop All</a>
+            <a href="lookbook.html">Lookbook</a>
+            <a href="about.html">Our Story</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="search.html">Search</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="cart.html">Bag (<span id="cartCount">0</span>)</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="product-breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <a href="shop.html">Shop</a>
+            <span>/</span>
+            <span id="productBreadcrumbName">Product</span>
+        </div>
+
+        <section class="product-detail-section" id="productDetails">
+
+            <div class="product-detail-image">
+                <img id="productDetailImage" src="" alt="Product image">
+            </div>
+
+            <div class="product-detail-info">
+                <p class="eyebrow" id="productDetailCategory"></p>
+
+<div class="product-size-selector">
+
+    <label for="productSize">Select Size</label>
+
+    <select id="productSize" required>
+        <option value="">Choose your size</option>
+    </select>
+
+</div>
+
+
+                <h1 id="productDetailName">Loading product...</h1>
+
+                <p class="detail-price" id="productDetailPrice"></p>
+
+                <div class="product-detail-divider"></div>
+
+                <p class="product-detail-description" id="productDetailDescription">
+                    Discover timeless design and thoughtful details with VELORA.
+                </p>
+
+                <button
+                    class="btn btn-primary product-add-button"
+                    id="productAddToCart"
+                    type="button"
+                >
+                    Add to Bag
+                </button>
+
+                <p class="product-delivery-note">
+                    Complimentary delivery on orders above Rs. 15,000.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="product-back-link">
+            <a href="shop.html" class="text-link">Continue Shopping</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-brand">
+            <a href="index.html" class="logo">VELORA<span>.</span></a>
+            <p>Timeless fashion. Thoughtful details. Lasting elegance.</p>
+        </div>
+
+        <div class="footer-column">
+            <h3>Explore</h3>
+            <a href="shop.html">Shop All</a>
+            <a href="clothing.html">Clothing</a>
+            <a href="jewellery.html">Jewellery</a>
+            <a href="lookbook.html">Lookbook</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Information</h3>
+            <a href="about.html">Our Story</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQs</a>
+            <a href="shipping-returns.html">Shipping & Returns</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Customer Care</h3>
+            <a href="size-guide.html">Size Guide</a>
+            <a href="cart.html">Shopping Bag</a>
+            <a href="wishlist.html">Wishlist</a>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 VELORA. All rights reserved.</p>
+            <p>Designed with timeless elegance.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
